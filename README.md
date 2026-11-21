@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The word 'robot' comes from the Czech word 'robota', meaning forced labour.
+Wombat poop is cube-shaped.
 <!--FACT:END-->
 
 </div>
