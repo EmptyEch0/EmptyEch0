@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Wombat poop is cube-shaped.
+There are more possible games of chess than atoms in the observable universe.
 <!--FACT:END-->
 
 </div>
