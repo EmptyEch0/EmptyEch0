@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-There are more possible games of chess than atoms in the observable universe.
+Python is named after Monty Python's Flying Circus, not the snake.
 <!--FACT:END-->
 
 </div>
