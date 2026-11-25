@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Python is named after Monty Python's Flying Circus, not the snake.
+A teaspoon of neutron star material would weigh about a billion tonnes on Earth.
 <!--FACT:END-->
 
 </div>
