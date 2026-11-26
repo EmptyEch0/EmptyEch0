@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-A teaspoon of neutron star material would weigh about a billion tonnes on Earth.
+Sea otters hold hands while sleeping so they don't drift apart.
 <!--FACT:END-->
 
 </div>
