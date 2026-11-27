@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Sea otters hold hands while sleeping so they don't drift apart.
+The Eiffel Tower can grow about 15 cm taller in summer as the iron expands.
 <!--FACT:END-->
 
 </div>
