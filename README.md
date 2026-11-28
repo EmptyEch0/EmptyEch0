@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The Eiffel Tower can grow about 15 cm taller in summer as the iron expands.
+Your brain uses roughly 20% of your body's energy while being about 2% of its weight.
 <!--FACT:END-->
 
 </div>
