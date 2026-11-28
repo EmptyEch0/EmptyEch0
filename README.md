@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Your brain uses roughly 20% of your body's energy while being about 2% of its weight.
+The first 1 GB hard drive (IBM, 1980) weighed over 200 kg and cost around $40,000.
 <!--FACT:END-->
 
 </div>
