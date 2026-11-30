@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The first 1 GB hard drive (IBM, 1980) weighed over 200 kg and cost around $40,000.
+Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.
 <!--FACT:END-->
 
 </div>
