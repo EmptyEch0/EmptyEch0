@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.
+Cows have best friends and get stressed when separated from them.
 <!--FACT:END-->
 
 </div>
