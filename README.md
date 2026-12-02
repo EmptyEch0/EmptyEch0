@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Cows have best friends and get stressed when separated from them.
+The original name of Google was 'BackRub'.
 <!--FACT:END-->
 
 </div>
