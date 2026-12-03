@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The original name of Google was 'BackRub'.
+A group of flamingos is called a 'flamboyance'.
 <!--FACT:END-->
 
 </div>
