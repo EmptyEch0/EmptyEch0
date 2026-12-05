@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-A group of flamingos is called a 'flamboyance'.
+The Great Wall of China is not visible to the naked eye from space.
 <!--FACT:END-->
 
 </div>
