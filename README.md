@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-JavaScript was created in about 10 days by Brendan Eich in 1995.
+Hot water can sometimes freeze faster than cold water — it's called the Mpemba effect.
 <!--FACT:END-->
 
 </div>
