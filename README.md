@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Koalas have fingerprints almost indistinguishable from human ones.
+There are more trees on Earth than stars in the Milky Way.
 <!--FACT:END-->
 
 </div>
