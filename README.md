@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-There are more trees on Earth than stars in the Milky Way.
+The 'QWERTY' layout was designed partly to stop early typewriter keys from jamming.
 <!--FACT:END-->
 
 </div>
