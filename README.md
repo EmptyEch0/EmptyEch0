@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The 'QWERTY' layout was designed partly to stop early typewriter keys from jamming.
+Water can boil and freeze at the same time at its triple point.
 <!--FACT:END-->
 
 </div>
