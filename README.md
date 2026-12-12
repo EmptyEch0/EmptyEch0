@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Water can boil and freeze at the same time at its triple point.
+Humans share about 60% of their DNA with bananas.
 <!--FACT:END-->
 
 </div>
