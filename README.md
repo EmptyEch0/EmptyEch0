@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Humans share about 60% of their DNA with bananas.
+The first website ever made is still online at info.cern.ch.
 <!--FACT:END-->
 
 </div>
