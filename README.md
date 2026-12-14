@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The first website ever made is still online at info.cern.ch.
+An octopus can taste with its arms.
 <!--FACT:END-->
 
 </div>
