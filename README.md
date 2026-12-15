@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-An octopus can taste with its arms.
+Venus is the hottest planet in the solar system, even though Mercury is closer to the Sun.
 <!--FACT:END-->
 
 </div>
