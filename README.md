@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Venus is the hottest planet in the solar system, even though Mercury is closer to the Sun.
+Linux's mascot, Tux, was chosen because Linus Torvalds was once bitten by a penguin.
 <!--FACT:END-->
 
 </div>
