@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Sloths can hold their breath longer than dolphins — up to 40 minutes.
+The human nose can distinguish at least a trillion different smells.
 <!--FACT:END-->
 
 </div>
