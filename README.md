@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The human nose can distinguish at least a trillion different smells.
+The 'Turing test' was proposed by Alan Turing in 1950 as 'the imitation game'.
 <!--FACT:END-->
 
 </div>
