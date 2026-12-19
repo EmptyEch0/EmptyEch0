@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The 'Turing test' was proposed by Alan Turing in 1950 as 'the imitation game'.
+Saturn would float in water if you could find a bathtub big enough — its density is lower than water's.
 <!--FACT:END-->
 
 </div>
