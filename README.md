@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Saturn would float in water if you could find a bathtub big enough — its density is lower than water's.
+The shortest war in history, between Britain and Zanzibar in 1896, lasted under 45 minutes.
 <!--FACT:END-->
 
 </div>
