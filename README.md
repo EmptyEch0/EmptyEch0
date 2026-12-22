@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The shortest war in history, between Britain and Zanzibar in 1896, lasted under 45 minutes.
+A bolt of lightning is about five times hotter than the surface of the Sun.
 <!--FACT:END-->
 
 </div>
