@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The first email was sent by Ray Tomlinson in 1971 — and he chose the @ symbol.
+Tardigrades can survive the vacuum of space.
 <!--FACT:END-->
 
 </div>
