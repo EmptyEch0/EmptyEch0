@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Tardigrades can survive the vacuum of space.
+Some metals, like gallium, melt in your hand.
 <!--FACT:END-->
 
 </div>
