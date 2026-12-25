@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-Some metals, like gallium, melt in your hand.
+ChatGPT reached 100 million users about two months after launch, one of the fastest-growing apps ever.
 <!--FACT:END-->
 
 </div>
