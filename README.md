@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-ChatGPT reached 100 million users about two months after launch, one of the fastest-growing apps ever.
+A single cloud can weigh more than a million kilograms.
 <!--FACT:END-->
 
 </div>
