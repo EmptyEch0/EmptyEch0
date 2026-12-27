@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-A single cloud can weigh more than a million kilograms.
+The heart of a blue whale is about the size of a small car.
 <!--FACT:END-->
 
 </div>
