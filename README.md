@@ -149,7 +149,7 @@ Alongside building, I spend a good amount of time on the research and people sid
 🧠 **Fun Fact of the Day**
 
 <!--FACT:START-->
-The heart of a blue whale is about the size of a small car.
+'Debugging' with a rubber duck — explaining code line by line to a toy — is a real technique from 'The Pragmatic Programmer'.
 <!--FACT:END-->
 
 </div>
